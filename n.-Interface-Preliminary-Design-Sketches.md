@@ -1,1 +1,6 @@
--
+![](https://github.com/BCDross/IST320-group-project/blob/main/Wiki-Images/Account%20Details.jpg)
+![](https://github.com/BCDross/IST320-group-project/blob/main/Wiki-Images/Admin%20Page.jpg)
+![](https://github.com/BCDross/IST320-group-project/blob/main/Wiki-Images/Browse%20Cards.jpg)
+![](https://github.com/BCDross/IST320-group-project/blob/main/Wiki-Images/HomePage.jpg)
+![](https://github.com/BCDross/IST320-group-project/blob/main/Wiki-Images/View%20Decks.jpg)
+![](https://github.com/BCDross/IST320-group-project/blob/main/Wiki-Images/View%20cards.jpg)
