@@ -3,10 +3,10 @@ Professor Phil Duncan - Bellevue College
 ISIT 320
 12/13/2020
 
-_**Problem Statement**_
+#### Problem Statement
 Insufficient planning and time management presented a series of setbacks to the project, and prevented a hosted solution from materializing.
 
-_**What Happened**_
+#### What Happened
 Looking back on this project, We had several issues that seemed to be easily fixed at first, but turned out to be rather difficult to surmount. When we first started, we truly thought we were keeping it simple as we were laying out what we wanted the app to do: let a user log in, be able to use the API to call cards for the user to browse and save in order to create a deck out of them. Simple as that. 
 
 **First problem:** The API was not giving us usable data. When we looked at the data given from the API, it turned out that whenever we called the API, the data was given in a single JSON object of JSON Objects rather than broken up into make JSON objects, which was frustrating and took up a lot of time to figure out how to do because we were expecting data to be easily deserialized into the individual cards and card sets. By the time we were able to figure it out, we found out that calls to the API would only let us get data for about 100 cards at a time. This wasn’t a problem in and of itself, just another example of a limitation that was missed in the initial investigation and planning stages. But we still were confident in ourselves because we thought that now we finished this part, all we needed to do was populate our database and figure out how to allow the user to log in, browse the cards and create a deck out of them. 
@@ -17,23 +17,23 @@ Looking back on this project, We had several issues that seemed to be easily fix
 
 **Fourth Issue:** Not enough planning into the later features. In an effort to keep things simple, we got complacent in thinking through the more advanced features, especially when we started coding them. One instance is where we were attempting to add a card to a deck. We decided on an MVC app, and with this we needed to know how to use multiple models in a view in order to properly create, display, and access multiple model objects. The first instance of this was attempting to set up the account page and display a list of the decks that user had created. We were able to successfully integrate having multiple models into one view, but it took a lot of time to research and by this point, we had only a couple of days to the deadline. Again we were able to complete the account page, but we were not able to complete the feature to add a card to a deck, which is a central feature to the app, being able to build a deck.
 
-_**Resolving These Issues**_
+#### Resolving These Issues
 **Complete and thorough investigation and planning:** Almost all of our issues could have been mostly, or even completely, avoided with more thorough investigation and planning. More careful reading of the API documentation would have exposed the 100 card limit, and the formatting of the return sets as a single element of json packages. This would have started research earlier into how to handle the deserialization. If we looked and investigated the hosting much sooner we would have seen the cost involved and maybe decided to go a different route.
 Thinking through the features and the functional requirements of each feature. 
 
 **Better Time Management:** Time management was something that went badly for us in two opposing ways, in the beginning we had the time to do things and chose not to because of other stresses(other classes projects) instead pushing it off later because we thought it would be easy and we had more than enough time. While near the end of the project, we were scrambling with the realization that we did not have enough time to complete the project. 
 
-_**Proposed Steps To Resolution Of The Issues**_
+#### Proposed Steps To Resolution Of The Issues
 The biggest technical fix at this point is to have the database be a different type of SQL database. Such as PostgreSQL, and abandoning the entity core framework in place of SQL database scripts to create the database and tables. Or leveraging a no-sql solution such as mongodb, to allow file based datastores to operate.
 
 The biggest overall fix for the development issues of the app aside from the database is to return to planning the features and getting all the details down on paper for the expected capabilities of the feature and the app as a whole.
 
-_**Implementation plans**_
+#### Implementation plans
 Due to the amount of work already done and the intertwined dependency on entity framework in the app at this point. We believe replacing MS SQL Server with another SQL database type is best. There are several measures that are free and have drop in nuget packages with minor code changes to support the new database type. PostgreSQL is the suggested replacement at this time due to cost reduction, ease of installation and operation, and simplicity of the database system operations. 
 
 Continued development of the remaining incomplete features is also a priority, as they are near completion and will present a fully working app.
 
-_**Future goals**_
-First Goal: Not repeat the mistakes that we have done during this time. Fully think through the remaining features before beginning to code. Doesn’t not need to be an excessive amount of planning or detail but does need to be enough of a functional engineering completed for the feature so that minimal engineering will need to be done while coding and implementing the feature.
-Second Goal: Add additional intermediate functionality features, Card Search and Deck Search. These are features that most people expect a similar site to have. As well as fully integrating the API calls into the search functionality to be able to have the search complete in the database first and if not found to do a call to the API to attempt to find the new card and update the database with the new card info.
-Third Goal: To add more advanced features to the base and intermediate features. Deck statistics, and card suggestions based on those statistics. These are multi-tiered features that will require a base level of functionality and then be improved and added to over time. Add a full card inventory system, with a card library that you can add the cards and the number of cards you have to that will also link you to which decks have this card in them already. This will allow users to be able to track their cards much easier.
+#### Future goals
+**First Goal:** Not repeat the mistakes that we have done during this time. Fully think through the remaining features before beginning to code. Doesn’t not need to be an excessive amount of planning or detail but does need to be enough of a functional engineering completed for the feature so that minimal engineering will need to be done while coding and implementing the feature.
+**Second Goal:** Add additional intermediate functionality features, Card Search and Deck Search. These are features that most people expect a similar site to have. As well as fully integrating the API calls into the search functionality to be able to have the search complete in the database first and if not found to do a call to the API to attempt to find the new card and update the database with the new card info.
+**Third Goal:** To add more advanced features to the base and intermediate features. Deck statistics, and card suggestions based on those statistics. These are multi-tiered features that will require a base level of functionality and then be improved and added to over time. Add a full card inventory system, with a card library that you can add the cards and the number of cards you have to that will also link you to which decks have this card in them already. This will allow users to be able to track their cards much easier.
